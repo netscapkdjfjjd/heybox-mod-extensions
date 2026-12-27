@@ -2,7 +2,7 @@
 
 - Steam AppID: `3527290`
 - Nexus Mods 游戏域名: `peak`（`details.nexusGameDomainName`）
-- manifest / heybox-mod-api: `1.17.0`
+- manifest `api_version`: `2.0.0`（类型依赖 `heybox-mod-api` 仍为 `1.17.0`）
 - 加载器：BepInEx 5（Mono），所有类型部署目标统一为 `{gamePath}`，安装指令使用完整的游戏根目录相对路径。
 - 游戏可执行文件：`PEAK.exe`；默认自定义 Mod 路径：`BepInEx/plugins`。
 
